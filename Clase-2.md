@@ -16,3 +16,5 @@ Encapsulamiento:
 1. Agregar a los atributos modificador de acceso private
 2. Por cada atributo implementar un metodo get (getters)
 3. Por cada atributo implementar un metodo set (setters)
+
+Libro it-ebooks.info -> search Head first Java 
